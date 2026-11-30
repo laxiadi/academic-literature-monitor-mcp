@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.laxiadi/academic-literature-monitor",
+  "title": "Academic Literature Monitor",
+  "description": "Search Crossref academic papers and DOI metadata through one unofficial MCP server.",
+  "version": "0.1.6",
+  "websiteUrl": "https://apify.com/laxlabs/academic-literature-monitor",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://laxlabs--academic-literature-monitor.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer authentication with your Apify API token. The header value must be the word Bearer, a space, and the token (from Apify Console → Settings → API & Integrations). Prefer a scoped token. Do not put the token value in this file.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/laxiadi/academic-literature-monitor-mcp",
+    "source": "github"
+  }
+}
